@@ -1,0 +1,18 @@
+{
+  "name": "Cinematic Wide",
+  "spell": "heavenlySword",
+  "seed": 3141,
+  "duration": 9.5,
+  "intensity": 1.15,
+  "primary": "#fff1d6",
+  "secondary": "#ffb94a",
+  "shadow": "#4f6fae",
+  "radius": 1.35,
+  "swordCount": 320,
+  "particleCount": 1,
+  "cameraMovement": 1,
+  "cameraShake": 1,
+  "destruction": 1,
+  "giantScale": 1.3,
+  "volleyCurve": 1.6
+}

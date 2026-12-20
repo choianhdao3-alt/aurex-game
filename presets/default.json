@@ -1,0 +1,18 @@
+{
+  "name": "Heavenly Sword Judgment",
+  "spell": "heavenlySword",
+  "seed": 8128,
+  "duration": 8,
+  "intensity": 1,
+  "primary": "#fff1d6",
+  "secondary": "#ffb94a",
+  "shadow": "#4f6fae",
+  "radius": 1,
+  "swordCount": 200,
+  "particleCount": 1,
+  "cameraMovement": 1,
+  "cameraShake": 1,
+  "destruction": 1,
+  "giantScale": 1,
+  "volleyCurve": 1
+}
